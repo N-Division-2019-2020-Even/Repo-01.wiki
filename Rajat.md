@@ -8,8 +8,16 @@
 
 # 7.  Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
 * Instructables.com 
-  [Instructables ](https://www.instructables.com/howto/ball+launcher/)
+  [Instructables ](https://www.instructables.com/howto/ball+launcher/).
+
   ![123](https://cdn.instructables.com/F1F/8PVG/IU1XN0GB/F1F8PVGIU1XN0GB.MEDIUM.jpg?auto=webp&&frame=1&crop=1.2:1&width=306)
+* makeblock [Makeblock](https://www.makeblock.com/)
+* Elekzone Technologies, Hubli. 
+
+  ![](https://lh3.googleusercontent.com/AqoZzzl_F71rA26XvoVGkh2tve7_5goVoyfNeFgL73bAdPlzt9soijBj-r8xDw-RK_4qT7C5jH9BJmB7=w185-h125-p-no)
+* Vertech Solutions [vertechsolutions.com](https://www.vertechsolutions.in/)
+* Amazon [Link](https://www.amazon.in/)
+* Science learn [Link](https://www.sciencelearn.org.nz/topics/engineering)
 
 
 
